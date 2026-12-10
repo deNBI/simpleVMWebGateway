@@ -1,5 +1,5 @@
 # --- Build Stage ---
-FROM openresty/openresty:1.31-alpine-slim@sha256:229f4340c7f09f4437e467b42dc1d9d95154e9a6731c036c883db4a65dc704a7 AS build-stage
+FROM openresty/openresty:1.31-alpine-slim@sha256:3497e3b9b47769ca458ec4269e9f701a6385f0171e9645214b83ad6a6ad4280c AS build-stage
 
 RUN apk update && apk upgrade --no-cache
 RUN apk add --no-cache \
@@ -26,7 +26,7 @@ RUN python3 -m venv /opt/venv \
     && /opt/venv/bin/pip install gunicorn uvicorn
 
 # --- Runtime Stage ---
-FROM openresty/openresty:1.31-alpine-slim@sha256:229f4340c7f09f4437e467b42dc1d9d95154e9a6731c036c883db4a65dc704a7 AS runtime-stage
+FROM openresty/openresty:1.31-alpine-slim@sha256:3497e3b9b47769ca458ec4269e9f701a6385f0171e9645214b83ad6a6ad4280c AS runtime-stage
 
 ENV PYTHONUNBUFFERED=1
 ENV PYTHONDONTWRITEBYTECODE=1
