@@ -15,7 +15,7 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
 
       - name: Run Python Audit
-        uses: denbi/portal-github-actions/python-audit@c2ef513fe071215f735524210227995c59e31293 # main
+        uses: denbi/portal-github-actions/python-audit@ab46f3a5925b181c1a2e10db126b40b66c77821b # main
         with:
           python_version: '3.14'
           requirements_files: 'FastapiOpenRestyConfigurator/requirements.txt'
