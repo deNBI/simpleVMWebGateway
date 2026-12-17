@@ -10,7 +10,7 @@ jobs:
             - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
             - name: Build and Scan Image
-              uses: denbi/portal-github-actions/build-and-scan-image@c2ef513fe071215f735524210227995c59e31293 # main
+              uses: denbi/portal-github-actions/build-and-scan-image@ab46f3a5925b181c1a2e10db126b40b66c77821b # main
               with:
                 image: localbuild/simplevm-webgateway:${{ github.sha }}
                 dockerfile: docker/Dockerfile
