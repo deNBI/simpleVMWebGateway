@@ -28,7 +28,7 @@ on:
 # those (which keeps the strict behavior).
 jobs:
   publish:
-    uses: denbi/portal-github-actions/.github/workflows/publish-branch-image.yml@c2ef513fe071215f735524210227995c59e31293 # main
+    uses: denbi/portal-github-actions/.github/workflows/publish-branch-image.yml@ab46f3a5925b181c1a2e10db126b40b66c77821b # main
     with:
       image_name: oci.bi.denbi.de/simplevm/forc
       dockerfile: docker/Dockerfile
