@@ -1,5 +1,5 @@
 fastapi==0.168.0
-uvicorn==0.56.0
+uvicorn==0.58.0
 werkzeug==3.1.9
 Jinja2==3.1.6
 python-dotenv==1.2.4
