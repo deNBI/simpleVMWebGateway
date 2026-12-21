@@ -12,7 +12,7 @@ on:
 
 jobs:
   publish:
-    uses: denbi/portal-github-actions/.github/workflows/publish-branch-image-no-scan.yml@main
+    uses: denbi/portal-github-actions/.github/workflows/publish-branch-image-no-scan.yml@ab46f3a5925b181c1a2e10db126b40b66c77821b # main
     with:
       image_name: oci.bi.denbi.de/simplevm/forc
       dockerfile: docker/Dockerfile
